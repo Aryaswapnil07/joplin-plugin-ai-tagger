@@ -1,0 +1,16 @@
+{
+	"manifest_version": 1,
+	"id": "io.github.aryaswapnil07.ai-tagger",
+	"app_min_version": "3.8",
+	"version": "1.0.0",
+	"name": "AI Smart Tagger",
+	"description": "Suggests tags for the current note using Joplin's built-in AI and local semantic search, reusing existing tags and letting you review before applying.",
+	"author": "Achintya Singh",
+	"homepage_url": "https://github.com/Aryaswapnil07/joplin-plugin-ai-tagger",
+	"repository_url": "https://github.com/Aryaswapnil07/joplin-plugin-ai-tagger",
+	"keywords": ["ai", "tags", "categorisation", "semantic-search"],
+	"categories": ["productivity"],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}

@@ -1,0 +1,32 @@
+{
+  "name": "joplin-plugin-ai-tagger",
+  "version": "1.0.0",
+  "description": "Suggests and applies note tags using Joplin's built-in AI and semantic search APIs with a review-before-apply dialog.",
+  "scripts": {
+    "dist": "webpack --env joplin-plugin-config=buildMain && webpack --env joplin-plugin-config=buildExtraScripts && webpack --env joplin-plugin-config=createArchive",
+    "test": "node --test tests/*.test.ts",
+    "prepare": "npm run dist",
+    "updateVersion": "webpack --env joplin-plugin-config=updateVersion"
+  },
+  "license": "MIT",
+  "keywords": [
+    "joplin-plugin",
+    "ai",
+    "tagging"
+  ],
+  "files": [
+    "publish"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "chalk": "^4.1.0",
+    "copy-webpack-plugin": "^11.0.0",
+    "fs-extra": "^10.1.0",
+    "glob": "^8.0.3",
+    "tar": "^6.1.11",
+    "ts-loader": "^9.3.1",
+    "typescript": "^5.6.0",
+    "webpack": "^5.95.0",
+    "webpack-cli": "^5.1.4"
+  }
+}
